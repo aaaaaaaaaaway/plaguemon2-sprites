@@ -161,7 +161,7 @@
 | Item | Price | Description | In Crystal |
 |---|--:|---|---|
 | SKATEBOARD |  | SKATE DECK v0.3 Jump with B. | BICYCLE |
-| DRIFT CAR |  | ? | TERU-SAMA |
+| GANDAMU! |  | ? | TERU-SAMA |
 | FLAMETHROWER |  | Fully restores a fainted POKéMON. | MAX REVIVE |
 | X ATTACK |  | Raises ATTACK. (1 BTL) |  |
 | GOD HAND |  | ? | TERU-SAMA |

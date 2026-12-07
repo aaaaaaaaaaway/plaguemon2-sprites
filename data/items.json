@@ -1,6 +1,6 @@
 {
  "game": "Plaguemon II: The AfterWorld",
- "version": "0.1.1",
+ "version": "0.1.2",
  "items": [
   {
    "id": 1,
@@ -183,7 +183,7 @@
   },
   {
    "id": 25,
-   "name": "DRIFT CAR",
+   "name": "GANDAMU!",
    "pocket": "Key Items",
    "price": 0,
    "description": "?",

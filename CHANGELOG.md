@@ -2,6 +2,15 @@
 
 What changed in each build of the game.
 
+## v0.1.2 (2026-12-07)
+
+- **Renamed items:** DRIFT CAR → GANDAMU!
+- **Renamed trainer classes:** SCIENTIST → SURGEON
+- **Trainer sprites:** SURGEON
+- **Intro:** grid scene changed
+- **Screens:** Intro backgrounds
+- **Overworld sprites:** 5 changed
+
 ## v0.1.1 (2026-11-21)
 
 - **New art:** SMEGMATIC, MELTEFAS (was SLUGMA), TOSHIOKI (was OCTILLERY)

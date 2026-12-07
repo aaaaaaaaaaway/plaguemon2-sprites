@@ -1,6 +1,6 @@
 {
  "game": "Plaguemon II: The AfterWorld",
- "version": "0.1.1",
+ "version": "0.1.2",
  "classes": [
   {
    "id": 1,
@@ -1790,8 +1790,8 @@
   },
   {
    "id": 20,
-   "name": "SCIENTIST",
-   "sprite": "sprites/trainers/20-scientist.png",
+   "name": "SURGEON",
+   "sprite": "sprites/trainers/20-surgeon.png",
    "trainers": [
     {
      "id": 1,
