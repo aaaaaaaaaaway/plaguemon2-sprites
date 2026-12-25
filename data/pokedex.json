@@ -1,6 +1,6 @@
 {
  "game": "Plaguemon II: The AfterWorld",
- "version": "0.1.2",
+ "version": "0.1.3",
  "types": [
   "ANGELIC",
   "CHEMICAL",
@@ -20586,7 +20586,7 @@
     {
      "id": 197,
      "name": "DAMNATEON",
-     "how": "special: game counter at RAM $D9C6 is 5 or more"
+     "how": "has died 2 or more times, or game counter at RAM $D9C6 is 5 or more"
     },
     {
      "id": 196,
@@ -21606,7 +21606,14 @@
      "pp": 5
     }
    ],
-   "wild": [],
+   "wild": [
+    {
+     "place": "Sewers",
+     "how": "walking (swarm)",
+     "chance": "40%",
+     "levels": "2-4"
+    }
+   ],
    "pokedex_text": "Three hundred million years ago, it hid on the sea floor. It also has eyes on its back that glow."
   },
   {
@@ -23031,7 +23038,13 @@
    "category": "NEW SPECIE",
    "height": "1'04\"",
    "weight": "9.0 lb",
-   "evolves_to": [],
+   "evolves_to": [
+    {
+     "id": 206,
+     "name": "DUOFUNTO",
+     "how": "has died 2 or more times, or game counter at RAM $D9C6 is 5 or more"
+    }
+   ],
    "evolves_from": [],
    "moves": [
     {
@@ -29595,7 +29608,7 @@
     {
      "id": 133,
      "name": "DEADDOG",
-     "how": "special: game counter at RAM $D9C6 is 5 or more"
+     "how": "has died 2 or more times, or game counter at RAM $D9C6 is 5 or more"
     }
    ],
    "moves": [
@@ -30558,17 +30571,18 @@
    "name": "DUOFUNTO",
    "form": null,
    "types": [
-    "MUTANT"
+    "MUTANT",
+    "SEX"
    ],
    "stats": {
-    "hp": 100,
-    "atk": 70,
-    "df": 70,
-    "spa": 65,
-    "spd": 65,
-    "spe": 45
+    "hp": 90,
+    "atk": 100,
+    "df": 120,
+    "spa": 100,
+    "spd": 100,
+    "spe": 110
    },
-   "total": 415,
+   "total": 620,
    "catch_rate": 190,
    "base_exp": 75,
    "gender": "50% female",
@@ -30577,9 +30591,9 @@
    "frames": 4,
    "animation": "script",
    "palette": [
-    "#d5839c",
-    "#bd4152",
-    "#291031"
+    "#de9c9c",
+    "#bd4162",
+    "#5a1862"
    ],
    "shiny_palette": [
     "#ffc531",
@@ -30600,7 +30614,13 @@
    "height": "4'11\"",
    "weight": "31.0 lb",
    "evolves_to": [],
-   "evolves_from": [],
+   "evolves_from": [
+    {
+     "id": 151,
+     "name": "TWOMEW",
+     "how": "has died 2 or more times, or game counter at RAM $D9C6 is 5 or more"
+    }
+   ],
    "moves": [
     {
      "level": 1,
@@ -30659,14 +30679,7 @@
      "pp": 20
     }
    ],
-   "wild": [
-    {
-     "place": "Sewers",
-     "how": "walking (swarm)",
-     "chance": "40%",
-     "levels": "2-4"
-    }
-   ],
+   "wild": [],
    "pokedex_text": "It hides deep inside caves where no light ever reaches it and remains virtually motionless there."
   },
   {

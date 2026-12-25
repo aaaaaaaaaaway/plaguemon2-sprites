@@ -1,6 +1,6 @@
 {
  "game": "Plaguemon II: The AfterWorld",
- "version": "0.1.2",
+ "version": "0.1.3",
  "classes": [
   {
    "id": 1,
@@ -1293,12 +1293,12 @@
   },
   {
    "id": 13,
-   "name": "ELITE FOUR",
-   "sprite": "sprites/trainers/13-elite-four.png",
+   "name": "MOTHER 世界",
+   "sprite": "sprites/trainers/13-mother.png",
    "trainers": [
     {
      "id": 1,
-     "name": "BRUNO",
+     "name": "NATURE",
      "party": [
       {
        "level": 42,
@@ -1364,12 +1364,12 @@
   },
   {
    "id": 14,
-   "name": "ELITE FOUR",
-   "sprite": "sprites/trainers/14-elite-four.png",
+   "name": "TESSERACT",
+   "sprite": "sprites/trainers/14-tesseract.png",
    "trainers": [
     {
      "id": 1,
-     "name": "KAREN",
+     "name": "HONEYCOMB",
      "party": [
       {
        "level": 42,
@@ -1435,12 +1435,12 @@
   },
   {
    "id": 15,
-   "name": "ELITE FOUR",
-   "sprite": "sprites/trainers/15-elite-four.png",
+   "name": "ORGANIC 世界",
+   "sprite": "sprites/trainers/15-organic.png",
    "trainers": [
     {
      "id": 1,
-     "name": "KOGA",
+     "name": "FLESH",
      "party": [
       {
        "level": 40,

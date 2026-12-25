@@ -18,4 +18,4 @@
 
 ## Evolution
 
-Evolves from [DEADDOG](133_DEADDOG.md) (special: game counter at RAM $D9C6 is 5 or more)
+Evolves from [DEADDOG](133_DEADDOG.md) (has died 2 or more times, or game counter at RAM $D9C6 is 5 or more)

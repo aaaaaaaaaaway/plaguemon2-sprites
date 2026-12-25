@@ -4,7 +4,7 @@
 
 See the [trainer data](../data/trainers.json) for held items and movesets.
 
-[ERIC&amp;DYLAN](#01-eric-dylan) · [INMATE (AILEEN)](#02-inmate) · [INMATE (JEFFREY)](#03-inmate) · [CULT LEADER](#04-cult-leader) · [U.N.A.](#05-u-n-a) · [JIHADIST](#06-jihadist) · [POGO CLOWN](#07-pogo-clown) · [POPE](#08-pope) · [NOIA AGENT](#09-noia-agent) · [POKéMON PROF.](#10-pokemon-prof) · [DIGITAL世界](#11-digital) · [PKMN TRAINER](#12-pkmn-trainer) · [ELITE FOUR (BRUNO)](#13-elite-four) · [ELITE FOUR (KAREN)](#14-elite-four) · [ELITE FOUR (KOGA)](#15-elite-four) · [PURE MATH](#16-pure-math) · [LEADER (BROCK)](#17-leader) · [LEADER (MISTY)](#18-leader) · [LEADER (LT.SURGE)](#19-leader) · [SURGEON](#20-surgeon) · [LEADER (ERIKA)](#21-leader) · [MENINO D RUA](#22-menino-d-rua) · [GOONER](#23-gooner) · [MASS SHOOTER](#24-mass-shooter) · [FEMBOY](#25-femboy) · [LEADER (JANINE)](#26-leader) · [COOLTRAINER (NICK, AARON, …)](#27-cooltrainer) · [COOLTRAINER (GWEN, LOIS, …)](#28-cooltrainer) · [E-GIRL](#29-e-girl) · [FENTANYL](#30-fentanyl) · [PLAGUEcorp.](#31-plaguecorp) · [REPTILIAN](#32-reptilian) · [SKIER](#33-skier) · [TEACHER](#34-teacher) · [LEADER (SABRINA)](#35-leader) · [MARANZA](#36-maranza) · [FISHER](#37-fisher) · [HUMAN](#38-human) · [SWIMMER♀](#39-swimmer) · [PRISONER](#40-prisoner) · [OBSCURE](#41-obscure) · [RIVAL](#42-rival) · [GUITARIST](#43-guitarist) · [PEST CONTROL](#44-pest-control) · [BIKER](#45-biker) · [LEADER (BLAINE)](#46-leader) · [JUGGALO](#47-juggalo) · [PUNKABBESTIA](#48-punkabbestia) · [STUPID HIPPY](#49-stupid-hippy) · [YAKUZA](#50-yakuza) · [ROCKET (EXECUTIVE)](#51-rocket) · [CONSPIRACY](#52-conspiracy) · [CAR STRUCK](#53-car-struck) · [ROMANI GIPSY](#54-romani-gipsy) · [ROCKET (EXECUTIVE, Radio Tower 5F)](#55-rocket) · [SAGE](#56-sage) · [CULTIST](#57-cultist) · [BOARDER](#58-boarder) · [PEDOPHILE (WILLIAM, DEREK, …)](#59-pedophile) · [SYNTHETIC](#60-synthetic) · [LESBIAN NUNS](#61-lesbian-nuns) · [PEDOPHILE (BEVERLY, RUTH, …)](#62-pedophile) · [AUTHOR神](#63-author) · [LEADER (BLUE)](#64-leader) · [OFFICER](#65-officer) · [ROCKET (POLICE)](#66-rocket) · [MYSTICALMAN](#67-mysticalman)
+[ERIC&amp;DYLAN](#01-eric-dylan) · [INMATE (AILEEN)](#02-inmate) · [INMATE (JEFFREY)](#03-inmate) · [CULT LEADER](#04-cult-leader) · [U.N.A.](#05-u-n-a) · [JIHADIST](#06-jihadist) · [POGO CLOWN](#07-pogo-clown) · [POPE](#08-pope) · [NOIA AGENT](#09-noia-agent) · [POKéMON PROF.](#10-pokemon-prof) · [DIGITAL世界](#11-digital) · [PKMN TRAINER](#12-pkmn-trainer) · [MOTHER 世界](#13-mother) · [TESSERACT](#14-tesseract) · [ORGANIC 世界](#15-organic) · [PURE MATH](#16-pure-math) · [LEADER (BROCK)](#17-leader) · [LEADER (MISTY)](#18-leader) · [LEADER (LT.SURGE)](#19-leader) · [SURGEON](#20-surgeon) · [LEADER (ERIKA)](#21-leader) · [MENINO D RUA](#22-menino-d-rua) · [GOONER](#23-gooner) · [MASS SHOOTER](#24-mass-shooter) · [FEMBOY](#25-femboy) · [LEADER (JANINE)](#26-leader) · [COOLTRAINER (NICK, AARON, …)](#27-cooltrainer) · [COOLTRAINER (GWEN, LOIS, …)](#28-cooltrainer) · [E-GIRL](#29-e-girl) · [FENTANYL](#30-fentanyl) · [PLAGUEcorp.](#31-plaguecorp) · [REPTILIAN](#32-reptilian) · [SKIER](#33-skier) · [TEACHER](#34-teacher) · [LEADER (SABRINA)](#35-leader) · [MARANZA](#36-maranza) · [FISHER](#37-fisher) · [HUMAN](#38-human) · [SWIMMER♀](#39-swimmer) · [PRISONER](#40-prisoner) · [OBSCURE](#41-obscure) · [RIVAL](#42-rival) · [GUITARIST](#43-guitarist) · [PEST CONTROL](#44-pest-control) · [BIKER](#45-biker) · [LEADER (BLAINE)](#46-leader) · [JUGGALO](#47-juggalo) · [PUNKABBESTIA](#48-punkabbestia) · [STUPID HIPPY](#49-stupid-hippy) · [YAKUZA](#50-yakuza) · [ROCKET (EXECUTIVE)](#51-rocket) · [CONSPIRACY](#52-conspiracy) · [CAR STRUCK](#53-car-struck) · [ROMANI GIPSY](#54-romani-gipsy) · [ROCKET (EXECUTIVE, Radio Tower 5F)](#55-rocket) · [SAGE](#56-sage) · [CULTIST](#57-cultist) · [BOARDER](#58-boarder) · [PEDOPHILE (WILLIAM, DEREK, …)](#59-pedophile) · [SYNTHETIC](#60-synthetic) · [LESBIAN NUNS](#61-lesbian-nuns) · [PEDOPHILE (BEVERLY, RUTH, …)](#62-pedophile) · [AUTHOR神](#63-author) · [LEADER (BLUE)](#64-leader) · [OFFICER](#65-officer) · [ROCKET (POLICE)](#66-rocket) · [MYSTICALMAN](#67-mysticalman)
 
 <a name="01-eric-dylan"></a>
 
@@ -142,35 +142,35 @@ See the [trainer data](../data/trainers.json) for held items and movesets.
 | CAL | [DIVINORUM](pokedex/153_DIVINORUM.md) Lv30, [CRUXADO](pokedex/156_CRUXADO.md) Lv30, [GAGOGO](pokedex/159_GAGOGO.md) Lv30 | Viridian City B1F |
 | CAL | [AYAHUASCO](pokedex/154_AYAHUASCO.md) Lv50, [INFERNATUS](pokedex/157_INFERNATUS.md) Lv50, [CROCOSNUFF](pokedex/160_CROCOSNUFF.md) Lv50 | Viridian City B1F |
 
-<a name="13-elite-four"></a>
+<a name="13-mother"></a>
 
-## ELITE FOUR (BRUNO)
+## MOTHER 世界
 
-<img src="trainers/13-elite-four.png" alt="ELITE FOUR">
-
-| Trainer | Team | Where |
-|---|---|---|
-| BRUNO | [JUTSUFAITA](pokedex/237_JUTSUFAITA.md) Lv42, [THAIFAITA](pokedex/106_THAIFAITA.md) Lv42, [MIKEFAITA](pokedex/107_MIKEFAITA.md) Lv42, [OBSIDIAN](pokedex/095_OBSIDIAN.md) Lv43, [KONGORISH](pokedex/068_KONGORISH.md) Lv46 | Indigo Plateau |
-
-<a name="14-elite-four"></a>
-
-## ELITE FOUR (KAREN)
-
-<img src="trainers/14-elite-four.png" alt="ELITE FOUR">
+<img src="trainers/13-mother.png" alt="MOTHER 世界">
 
 | Trainer | Team | Where |
 |---|---|---|
-| KAREN | [DAMNATEON](pokedex/197_DAMNATEON.md) Lv42, [LARSENEF](pokedex/045_LARSENEF.md) Lv42, [TREROR](pokedex/094_TREROR.md) Lv45, [SKARKROW](pokedex/198_SKARKROW.md) Lv44, [HOUNDOOM](pokedex/229_HOUNDOOM.md) Lv47 | Indigo Plateau |
+| NATURE | [JUTSUFAITA](pokedex/237_JUTSUFAITA.md) Lv42, [THAIFAITA](pokedex/106_THAIFAITA.md) Lv42, [MIKEFAITA](pokedex/107_MIKEFAITA.md) Lv42, [OBSIDIAN](pokedex/095_OBSIDIAN.md) Lv43, [KONGORISH](pokedex/068_KONGORISH.md) Lv46 | Indigo Plateau |
 
-<a name="15-elite-four"></a>
+<a name="14-tesseract"></a>
 
-## ELITE FOUR (KOGA)
+## TESSERACT
 
-<img src="trainers/15-elite-four.png" alt="ELITE FOUR">
+<img src="trainers/14-tesseract.png" alt="TESSERACT">
 
 | Trainer | Team | Where |
 |---|---|---|
-| KOGA | [NAZITANK](pokedex/168_NAZITANK.md) Lv40, [CHORDYCEPS](pokedex/049_CHORDYCEPS.md) Lv41, [/NEURONET](pokedex/205_NEURONET.md) Lv43, [KUMORAH](pokedex/089_KUMORAH.md) Lv42, [TRIZOM](pokedex/169_TRIZOM.md) Lv44 | Indigo Plateau |
+| HONEYCOMB | [DAMNATEON](pokedex/197_DAMNATEON.md) Lv42, [LARSENEF](pokedex/045_LARSENEF.md) Lv42, [TREROR](pokedex/094_TREROR.md) Lv45, [SKARKROW](pokedex/198_SKARKROW.md) Lv44, [HOUNDOOM](pokedex/229_HOUNDOOM.md) Lv47 | Indigo Plateau |
+
+<a name="15-organic"></a>
+
+## ORGANIC 世界
+
+<img src="trainers/15-organic.png" alt="ORGANIC 世界">
+
+| Trainer | Team | Where |
+|---|---|---|
+| FLESH | [NAZITANK](pokedex/168_NAZITANK.md) Lv40, [CHORDYCEPS](pokedex/049_CHORDYCEPS.md) Lv41, [/NEURONET](pokedex/205_NEURONET.md) Lv43, [KUMORAH](pokedex/089_KUMORAH.md) Lv42, [TRIZOM](pokedex/169_TRIZOM.md) Lv44 | Indigo Plateau |
 
 <a name="16-pure-math"></a>
 

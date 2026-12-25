@@ -2,6 +2,16 @@
 
 What changed in each build of the game.
 
+## v0.1.3 (2026-12-25)
+
+- **New art:** DUOFUNTO
+- **Type changes:** DUOFUNTO MUTANT → MUTANT/SEX
+- **Stats:** DUOFUNTO (HP 100 → 90, Attack 70 → 100, Defense 70 → 120, Sp. Atk 65 → 100, Sp. Def 65 → 100, Speed 45 → 110)
+- **New evolution method:** deaths. TWOMEW now evolves into DUOFUNTO, and DEADDOG into DAMNATEON, after dying 2 or more times (or when the game counter at RAM $D9C6 is 5 or more)
+- **Wild encounters:** ZIRLORG, DUOFUNTO
+- **Renamed trainers:** ELITE FOUR BRUNO → MOTHER 世界 NATURE, ELITE FOUR KAREN → TESSERACT HONEYCOMB, ELITE FOUR KOGA → ORGANIC 世界 FLESH
+- **Trainer sprites:** MOTHER 世界
+
 ## v0.1.2 (2026-12-07)
 
 - **Renamed items:** DRIFT CAR → GANDAMU!
